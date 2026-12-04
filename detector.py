@@ -10,7 +10,7 @@ params = {
     "id": payload
 }
 
-def check_sql_names():
+def check_sql_names(url):
     print("Testing:", url)
 
     try:
