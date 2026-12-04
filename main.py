@@ -1,5 +1,5 @@
+import detector
 
-
-print("URL-Base SQL Injection Detector")
+print("Footprint URL-Base SQL  Injection Detector ")
 
 
