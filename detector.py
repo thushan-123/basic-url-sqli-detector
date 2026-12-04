@@ -1,7 +1,6 @@
 
 import requests
 
-url = "http://127.0.0.1/SQL/sqli-labs-master/Less-1/index.php"
 
 # SQL injection payload
 payload = "'"
